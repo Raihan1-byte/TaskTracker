@@ -1,26 +1,81 @@
 {
-  "task": [
-    {
-      "id": 1,
-      "description": "Learn to track tasks",
-      "status": "To do",
-      "CreatedAt": "",
-      "UpdatedAt": ""
-    },
-
-    {
-      "id": 2,
-      "description": "Build a Chair",
-      "status": "Completed",
-      "CreatedAt": "",
-      "UpdatedAt": ""
-    },
-    {
-      "id": 3,
-      "description": "Build A table",
-      "status": "Completed",
-      "CreatedAt": "",
-      "UpdatedAt": ""
-    }
-  ]
+    "task": [
+        {
+            "id": 1,
+            "description": "Learn to track tasks",
+            "status": "To do",
+            "CreatedAt": "",
+            "UpdatedAt": ""
+        },
+        {
+            "id": 2,
+            "description": "Build a Chair",
+            "status": "Completed",
+            "CreatedAt": "",
+            "UpdatedAt": ""
+        },
+        {
+            "id": 3,
+            "description": "Build A table",
+            "status": "Completed",
+            "CreatedAt": "",
+            "UpdatedAt": ""
+        },
+        {
+            "id": 4,
+            "Description": "Take trash out",
+            "Status": "To do",
+            "CreatedAt": "",
+            "Updated At": ""
+        },
+        {
+            "id": 5,
+            "Description": "Buy computer",
+            "Status": "To do",
+            "CreatedAt": "",
+            "Updated At": ""
+        },
+        {
+            "id": 6,
+            "Description": "Buy groceries",
+            "Status": "To do",
+            "CreatedAt": "Mon Nov  9 19:35:55 2026",
+            "Updated At": "Mon Nov  9 19:35:55 2026"
+        },
+        {
+            "id": 7,
+            "Description": "Get groceries",
+            "Status": "To do",
+            "CreatedAt": "Mon Nov  9 19:56:07 2026",
+            "Updated At": "Mon Nov  9 19:56:07 2026"
+        },
+        {
+            "id": 8,
+            "Description": "Take out trash",
+            "Status": "Done",
+            "CreatedAt": "Mon Nov  9 20:00:36 2026",
+            "Updated At": "Mon Nov  9 20:00:36 2026"
+        },
+        {
+            "id": 9,
+            "Description": "Do dishes",
+            "Status": "Not Done",
+            "CreatedAt": "Mon Nov  9 20:01:03 2026",
+            "Updated At": "Mon Nov  9 20:01:03 2026"
+        },
+        {
+            "id": 10,
+            "Description": "Clean Room",
+            "Status": "In Progress",
+            "CreatedAt": "Mon Nov  9 20:01:19 2026",
+            "Updated At": "Mon Nov  9 20:01:19 2026"
+        },
+        {
+            "id": 11,
+            "Description": "Buy Screen Protector",
+            "Status": "Not Done",
+            "CreatedAt": "Mon Nov 16 19:42:01 2026",
+            "Updated At": "Mon Nov 23 20:04:33 2026"
+        }
+    ]
 }
