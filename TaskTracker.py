@@ -80,7 +80,34 @@ def UpdateTask():
     ListTasks()
 
 def DeleteTask():
-    pass
+    with open ("tasks.json", "r") as f:
+        data = json.load(f)
+    ItemDataList = data["task"]
+    ListTasks()
+
+    SelectedID = int(input("What is the ID number of the task you wish to delete?"))
+        
+    
+    TaskToBeDeleted = next((task for task in ItemDataList if task.get("id") == SelectedID), None)
+
+    if TaskToBeDeleted == None:
+        print("Task with ID does not exist")
+        return "Task with ID does not exist"
+    print(TaskToBeDeleted)
+
+
+    for index, item in enumerate(data["task"]):
+        if item["id"] == SelectedID:
+            removed_task = data["task"].pop(index)
+            print(f"Removed task {removed_task['id']}")
+
+
+
+    with open ("tasks.json", "w") as f:
+        json.dump(data, f, indent=4)
+
+    ListTasks()
+
 
 def ListTasks():
     with open("tasks.json", "r") as file:
@@ -110,6 +137,10 @@ if __name__ == "__main__":
 
     parser_Add = subparsers.add_parser("add", help="Add a task")
     parser_Add.set_defaults(func=AddTask)
+
+    parser_Delete = subparsers.add_parser("delete", help="Delete a task")
+    parser_Delete.set_defaults(func=DeleteTask)
+
     
    # parser.add_subparsers(
   #      "list", 

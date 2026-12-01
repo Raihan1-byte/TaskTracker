@@ -29,13 +29,6 @@
             "Updated At": ""
         },
         {
-            "id": 5,
-            "Description": "Buy computer",
-            "Status": "To do",
-            "CreatedAt": "",
-            "Updated At": ""
-        },
-        {
             "id": 6,
             "Description": "Buy groceries",
             "Status": "To do",
@@ -62,20 +55,6 @@
             "Status": "Not Done",
             "CreatedAt": "Mon Nov  9 20:01:03 2026",
             "Updated At": "Mon Nov  9 20:01:03 2026"
-        },
-        {
-            "id": 10,
-            "Description": "Clean Room",
-            "Status": "In Progress",
-            "CreatedAt": "Mon Nov  9 20:01:19 2026",
-            "Updated At": "Mon Nov  9 20:01:19 2026"
-        },
-        {
-            "id": 11,
-            "Description": "Buy Screen Protector",
-            "Status": "Not Done",
-            "CreatedAt": "Mon Nov 16 19:42:01 2026",
-            "Updated At": "Mon Nov 23 20:04:33 2026"
         }
     ]
 }
